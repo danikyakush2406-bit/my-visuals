@@ -1,0 +1,47 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.14.10
+"Lock for cache='/home/codespace/.gradle/caches/fabric-loom', project=':'" is currently held by pid '391621'.
+Locking process does not exist, assuming abrupt termination and deleting lock file.
+Found existing cache lock file (ACQUIRED_PREVIOUS_OWNER_MISSING), rebuilding loom cache. This may have been caused by a failed or canceled build.
+
+The message received from the daemon indicates that the daemon has disappeared.
+Build request sent: Build{id=2b54dd91-a3a8-4009-ac81-dba6150a7f8d, currentDir=/workspaces/my-visuals}
+Attempting to read last messages from the daemon log...
+Daemon pid: 443111
+  log file: /home/codespace/.gradle/daemon/9.8.2/daemon-443111.out.log
+----- Last 20 lines from daemon log file - daemon-443111.out.log -----
+2026-12-26T18:20:54.896+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-12-26T18:20:54.897+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-12-26T18:20:54.898+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-12-26T18:20:54.901+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-12-26T18:20:54.902+0000 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=2b54dd91-a3a8-4009-ac81-dba6150a7f8d, currentDir=/workspaces/my-visuals}. Dispatching build started information...
+2026-12-26T18:20:54.902+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 31: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@13daff5f
+2026-12-26T18:20:54.906+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2026-12-26T18:20:54.906+0000 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 443111). The daemon log file: /home/codespace/.gradle/daemon/9.8.2/daemon-443111.out.log
+2026-12-26T18:20:54.911+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ApplyClientEnvironmentVariables] Configuring env variables: [PATH, DOTNET_USE_POLLING_FILE_WATCHER, CODESPACES, CODESPACE_VSCODE_FOLDER, PROMPT_DIRTRIM, VSCODE_GIT_IPC_HANDLE, VSCODE_PYTHON_AUTOACTIVATE_GUARD, PIPX_HOME, HUGO_DIR, MAVEN_HOME, GITHUB_API_URL, MAVEN_ROOT, ORYX_PREFER_USER_INSTALLED_SDKS, COLORTERM, DOCKER_BUILDKIT, SDKMAN_DIR, VSCODE_GIT_ASKPASS_NODE, TERM_PROGRAM_VERSION, PWD, GIT_ASKPASS, CONDA_SCRIPT, SDKMAN_BROKER_API, HUGO_ROOT, NVM_CD_FLAGS, SHELL, LESSOPEN, SDKMAN_CANDIDATES_API, GITHUB_TOKEN, GITHUB_GRAPHQL_URL, DEBIAN_FLAVOR, GOPATH, OLDPWD, GITHUB_CODESPACE_TOKEN, ContainerVersion, PHP_PATH, RAILS_DEVELOPMENT_HOSTS, GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN, DOTNET_ROOT, NVM_SYMLINK_CURRENT, PYTHON_ROOT, DEBUGINFOD_URLS, GITHUB_USER, LS_COLORS, SHLVL, PIPX_BIN_DIR, ORYX_ENV_TYPE, DOTNET_RUNNING_IN_CONTAINER, LESSCLOSE, BROWSER, MANPATH, JAVA_ROOT, GITHUB_SERVER_URL, CLOUDENV_ENVIRONMENT_ID, JAVA_HOME, GIT_EDITOR, ORYX_SDK_STORAGE_BASE_URL, TERM, FEATURE_SPARK_POST_COMMIT_CREATE_ITERATION, LANG, GRADLE_HOME, VSCODE_GIT_ASKPASS_MAIN, INTERNAL_VSCS_TARGET_URL, NVM_INC, VSCODE_IPC_HOOK_CLI, GITHUB_REPOSITORY, CONDA_DIR, VSCODE_GIT_ASKPASS_EXTRA_ARGS, SDKMAN_CANDIDATES_DIR, _, NUGET_XMLDOC_MODE, RUBY_HOME, NODE_ROOT, NVM_DIR, ENABLE_DYNAMIC_INSTALL, TERM_PROGRAM, SHELL_LOGGED_IN, PYTHON_PATH, PYTHONIOENCODING, RBENV_ROOT, DOTNET_SKIP_FIRST_TIME_EXPERIENCE, PHP_ROOT, SDKMAN_PLATFORM, RUBY_ROOT, USER, GOROOT, ORYX_DIR, JUPYTERLAB_PATH, HOSTNAME, NVM_BIN, CODESPACE_NAME, NPM_GLOBAL, HOME, DYNAMIC_INSTALL_ROOT_DIR]
+2026-12-26T18:20:54.928+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=2b54dd91-a3a8-4009-ac81-dba6150a7f8d, currentDir=/workspaces/my-visuals}
+2026-12-26T18:20:54.929+0000 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2026-12-26T18:20:54.930+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy
+2026-12-26T18:20:54.931+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-12-26T18:20:54.939+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-12-26T18:20:54.939+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=b1718069-20c9-4a42-a2bc-9860def86dde,javaHome=/usr/local/sdkman/candidates/java/25.0.5.0+2-ms,javaVersion=25,javaVendor=Microsoft,daemonRegistryDir=/home/codespace/.gradle/daemon,pid=443111,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx1200m,-Dfile.encoding=UTF-8,-Duser.country,-Duser.language=en,-Duser.variant]
+Fabric Loom: 1.14.10
+"Lock for cache='/home/codespace/.gradle/caches/fabric-loom', project=':'" is currently held by pid '391621'.
+Locking process does not exist, assuming abrupt termination and deleting lock file.
+Found existing cache lock file (ACQUIRED_PREVIOUS_OWNER_MISSING), rebuilding loom cache. This may have been caused by a failed or canceled build.
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.----- End of the daemon log -----
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.

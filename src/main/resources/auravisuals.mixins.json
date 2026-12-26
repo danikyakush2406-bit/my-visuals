@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.example.myvisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "NoFriendDamageMixin",
+    "SwingSpeedMixin",
+    "ViewModelMixin",
+    "FakeNickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
