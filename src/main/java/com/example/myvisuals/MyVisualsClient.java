@@ -165,10 +165,12 @@ public class MyVisualsClient implements ClientModInitializer {
             int l = this.width / 2 - 165, r = this.width / 2 + 5, y = this.height / 2 - 45;
             this.addDrawableChild(ButtonWidget.builder(Text.literal("Моя броня: " + (showMyArmor ? "§aВКЛ" : "§cВЫКЛ")), b -> { showMyArmor = !showMyArmor; b.setMessage(Text.literal("Моя броня: " + (showMyArmor ? "§aВКЛ" : "§cВЫКЛ"))); }).dimensions(l, y, 160, 20).build());
             this.addDrawableChild(ButtonWidget.builder(Text.literal("Target HUD: " + (showTargetHud ? "§aВКЛ" : "§cВЫКЛ")), b -> { showTargetHud = !showTargetHud; b.setMessage(Text.literal("Target HUD: " + (showTargetHud ? "§aВКЛ" : "§cВЫКЛ"))); }).dimensions(l, y + 25, 160, 20).build());
+
             this.addDrawableChild(ButtonWidget.builder(Text.literal("Эффекты: " + (showPotions ? "§aВКЛ" : "§cВЫКЛ")), b -> { showPotions = !showPotions; b.setMessage(Text.literal("Эффекты: " + (showPotions ? "§aВКЛ" : "§cВЫКЛ"))); }).dimensions(l, y + 50, 160, 20).build());
             this.addDrawableChild(ButtonWidget.builder(Text.literal("FullBright: " + (fullBright ? "§aВКЛ" : "§cВЫКЛ")), b -> { fullBright = !fullBright; b.setMessage(Text.literal("FullBright: " + (fullBright ? "§aВКЛ" : "§cВЫКЛ"))); }).dimensions(l, y + 75, 160, 20).build());
             this.addDrawableChild(ButtonWidget.builder(Text.literal("Автокликер (R): " + (autoClicker ? "§aВКЛ" : "§cВЫКЛ")), b -> { autoClicker = !autoClicker; b.setMessage(Text.literal("Автокликер (R): " + (autoClicker ? "§aВКЛ" : "§cВЫКЛ"))); }).dimensions(r, y, 160, 20).build());
-            this.addDrawableChild(ButtonWidget.builder(Text.literal("Скорость: " + (20 / clickDelayTicks) + " CPS"), b -> { clickDelayTicks = (clickDelayTicks == 1) ? 2 : (clickDelayTicks == 2 ? 4 : 1); b.setMessage(Text.literal("Скорость: " + (20 / clickDelayTicks) + " CPS")); }).dimensions(r, y + 25, 160,
+            this.addDrawableChild(ButtonWidget.builder(Text.literal("Скорость: " + (20 / clickDelayTicks) + " CPS"), b -> { clickDelayTicks = (clickDelayTicks == 1) ? 2 : (clickDelayTicks == 2 ? 4 : 1); b.setMessage(Text.literal("Скорость: " + (20 / clickDelayTicks) + " CPS")); }).dimensions(r, y + 25, 160,20).build());
+
             this.addDrawableChild(ButtonWidget.builder(Text.literal("ChatHelper: " + (chatHelper ? "§aВКЛ" : "§cВЫКЛ")), b -> { chatHelper = !chatHelper; b.setMessage(Text.literal("ChatHelper: " + (chatHelper ? "§aВКЛ" : "§cВЫКЛ"))); }).dimensions(r, y + 50, 160, 20).build());
             this.addDrawableChild(ButtonWidget.builder(Text.literal("PvP Safe: " + (pvpSafe ? "§aВКЛ" : "§cВЫКЛ")), b -> { pvpSafe = !pvpSafe; b.setMessage(Text.literal("PvP Safe: " + (pvpSafe ? "§aВКЛ" : "§cВЫКЛ"))); }).dimensions(r, y + 75, 160, 20).build());
         }
