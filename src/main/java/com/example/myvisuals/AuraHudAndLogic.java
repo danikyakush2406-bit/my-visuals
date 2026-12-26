@@ -11,7 +11,7 @@ public class AuraHudAndLogic {
         if (c.player == null || c.getNetworkHandler() == null) return;
         Set<String> cur = new HashSet<>();
         for (PlayerListEntry e : c.getNetworkHandler().getPlayerList()) {
-            String n = e.getProfile().getName();
+            String n = e.getProfile().name();
             if (AuraConfig.isFriend(n)) {
                 cur.add(n);
                 if (AuraConfig.notifyFriendJoin && !onlineCache.contains(n))
